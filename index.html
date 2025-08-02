@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salon Appointment Scheduler</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="d-flex align-items-center justify-content-center mb-4" style="gap: 12px;">
+            <span style="display:inline-flex;align-items:center;justify-content:center;height:35px;width:35px;border-radius:50%;background:linear-gradient(90deg,#8f94fb 0%,#4e54c8 100%);box-shadow:0 2px 8px rgba(78,84,200,0.12);">
+                <img src="https://cdn-icons-png.flaticon.com/512/2922/2922561.png" alt="Salon Logo" style="height:22px;width:22px;">
+            </span>
+            <h1 class="mb-0 text-center" style="color:#4e54c8; font-family: 'Pacifico', cursive; font-size: 1.2rem; letter-spacing: 1px; display: inline-block;">The Style Studio Salon</h1>
+        </div>
+        <p class="text-center" style="color:#6a82fb; font-size:1.2rem;">Your one-stop solution for managing appointments efficiently.</p>
+        <!-- Salon Appointment Layout -->
+        <h2 class="mt-5 text-center" style="color:#ffd600; background: linear-gradient(90deg, #43cea2 0%, #185a9d 100%); padding: 10px; border-radius: 8px;">Salon Stylist Schedule (Mon-Sat)</h2>
+        <div class="table-responsive mt-4">
+            <table class="table table-bordered text-center align-middle shadow-lg" style="background: #fffbe7; border-radius: 10px; overflow: hidden;">
+                <thead style="background: linear-gradient(90deg, #ffecd2 0%, #fcb69f 100%);">
+                    <tr>
+                        <th>Time Slot</th>
+                        <th>Junior Stylist</th>
+                        <th>Senior Stylist</th>
+                        <th>Master Stylist</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>09:00 - 10:00</td>
+                        <td><button class="btn btn-pink book-btn" data-stylist="Junior" data-time="09:00 - 10:00">Book</button></td>
+                        <td><button class="btn btn-blue book-btn" data-stylist="Senior" data-time="09:00 - 10:00">Book</button></td>
+                        <td><button class="btn btn-green book-btn" data-stylist="Master" data-time="09:00 - 10:00">Book</button></td>
+                    </tr>
+                    <tr>
+                        <td>10:00 - 11:00</td>
+                        <td><button class="btn btn-pink book-btn" data-stylist="Junior" data-time="10:00 - 11:00">Book</button></td>
+                        <td><button class="btn btn-blue book-btn" data-stylist="Senior" data-time="10:00 - 11:00">Book</button></td>
+                        <td><button class="btn btn-green book-btn" data-stylist="Master" data-time="10:00 - 11:00">Book</button></td>
+                    </tr>
+                    <tr>
+                        <td>11:00 - 12:00</td>
+                        <td><button class="btn btn-pink book-btn" data-stylist="Junior" data-time="11:00 - 12:00">Book</button></td>
+                        <td><button class="btn btn-blue book-btn" data-stylist="Senior" data-time="11:00 - 12:00">Book</button></td>
+                        <td><button class="btn btn-green book-btn" data-stylist="Master" data-time="11:00 - 12:00">Book</button></td>
+                    </tr>
+                    <tr>
+                        <td>12:00 - 13:00</td>
+                        <td><button class="btn btn-pink book-btn" data-stylist="Junior" data-time="12:00 - 13:00">Book</button></td>
+                        <td><button class="btn btn-blue book-btn" data-stylist="Senior" data-time="12:00 - 13:00">Book</button></td>
+                        <td><button class="btn btn-green book-btn" data-stylist="Master" data-time="12:00 - 13:00">Book</button></td>
+                    </tr>
+                    <tr>
+                        <td>14:00 - 15:00</td>
+                        <td><button class="btn btn-pink book-btn" data-stylist="Junior" data-time="14:00 - 15:00">Book</button></td>
+                        <td><button class="btn btn-blue book-btn" data-stylist="Senior" data-time="14:00 - 15:00">Book</button></td>
+                        <td><button class="btn btn-green book-btn" data-stylist="Master" data-time="14:00 - 15:00">Book</button></td>
+                    </tr>
+                    <tr>
+                        <td>15:00 - 16:00</td>
+                        <td><button class="btn btn-pink book-btn" data-stylist="Junior" data-time="15:00 - 16:00">Book</button></td>
+                        <td><button class="btn btn-blue book-btn" data-stylist="Senior" data-time="15:00 - 16:00">Book</button></td>
+                        <td><button class="btn btn-green book-btn" data-stylist="Master" data-time="15:00 - 16:00">Book</button></td>
+                    </tr>
+                    <tr>
+                        <td>16:00 - 17:00</td>
+                        <td><button class="btn btn-pink book-btn" data-stylist="Junior" data-time="16:00 - 17:00">Book</button></td>
+                        <td><button class="btn btn-blue book-btn" data-stylist="Senior" data-time="16:00 - 17:00">Book</button></td>
+                        <td><button class="btn btn-green book-btn" data-stylist="Master" data-time="16:00 - 17:00">Book</button></td>
+                    </tr>
+                </tbody>
+            </table>
+            <p class="text-muted text-center">* Appointments available Monday to Saturday. Closed on Sundays.</p>
+        </div>
+        <div id="booking-confirmation" class="alert alert-info mt-4 d-none text-center" style="font-size:1.1rem;"></div>
+        <!-- End Salon Appointment Layout -->
+    </div>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="js/app.js"></script>
+
+<!-- Booking Form Modal -->
+<div id="bookingModal" style="display:none; position:fixed; top:20%; left:35%; background:#fff; padding:20px; border:1px solid #ccc; box-shadow:0 0 10px rgba(0,0,0,0.3); z-index:1000;">
+  <h3>Book Appointment</h3>
+  <form id="bookingForm">
+    <label>Stylist:</label><br>
+    <input type="text" id="stylist" name="stylist" readonly><br><br>
+
+    <label>Time Slot:</label><br>
+    <input type="text" id="timeSlot" name="timeSlot" readonly><br><br>
+
+    <label>Your Name:</label><br>
+    <input type="text" name="customerName" required><br><br>
+
+    <label>Phone Number:</label><br>
+    <input type="tel" name="phone" required><br><br>
+
+    <button type="submit">Confirm Booking</button>
+    <button type="button" onclick="closeModal()">Cancel</button>
+  </form>
+</div>
+
+<!-- Overlay -->
+<div id="overlay" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.5); z-index:999;" onclick="closeModal()"></div>
+
+
+<script>
+  function bookAppointment(stylist, time) {
+    document.getElementById('stylist').value = stylist;
+    document.getElementById('timeSlot').value = time;
+    document.getElementById('bookingModal').style.display = 'block';
+    document.getElementById('overlay').style.display = 'block';
+  }
+
+  function closeModal() {
+    document.getElementById('bookingModal').style.display = 'none';
+    document.getElementById('overlay').style.display = 'none';
+  }
+
+  document.getElementById('bookingForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('Booking confirmed! Thank you.');
+    closeModal();
+    this.reset();
+  });
+</script>
+
+</body>
+</html>
